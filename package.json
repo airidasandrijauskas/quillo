@@ -1,0 +1,10 @@
+{
+  "name": "quillo",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Quillo: investment discussion and learning platform (static site + Supabase)",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js && npx serve public"
+  }
+}
